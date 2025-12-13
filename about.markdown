@@ -1,6 +1,6 @@
 ---
-layout: page
-title: 소개 
+layout: post
+title: 소개
 permalink: /about/
 ---
 
